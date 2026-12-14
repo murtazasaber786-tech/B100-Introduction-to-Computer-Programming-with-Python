@@ -1,0 +1,9 @@
+sku,name,price,quantity,supplier_id,reorder_level
+MLK001,Whole Milk 1L,1.19,40,S02,15
+YOG001,Natural Yoghurt 500g,1.49,12,S02,15
+BRD001,Rye Bread 750g,2.29,25,S01,10
+APL001,Apples 1kg,2.99,30,S01,12
+BAN001,Bananas 1kg,1.79,8,S01,10
+WTR001,Sparkling Water 1.5L,0.69,120,S03,40
+JUC001,Orange Juice 1L,1.99,18,S03,12
+EGG001,Eggs (10 pack),2.49,22,S01,10
